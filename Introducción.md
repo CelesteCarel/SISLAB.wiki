@@ -1,0 +1,1 @@
+Este proyecto existe porque se necesitan resolver los problemas al ingresar o registrar la asistencia de las personas que entran al laboratorio
